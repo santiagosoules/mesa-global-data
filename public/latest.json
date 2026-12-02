@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:56:07+00:00",
+  "generated_at": "2026-12-02T18:17:59+00:00",
   "observations": {
     "bank_reserves": {
       "access": "public",
@@ -233,7 +233,7 @@
     },
     "ofr_fsi_credit": {
       "access": "public",
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-30",
       "data_kind": "derived",
       "frequency": "daily",
       "instrument": "OFR Financial Stress Index credit-market contribution",
@@ -244,20 +244,20 @@
         "publication_date_method": "dataset date"
       },
       "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
-      "publication_date": "2026-11-26",
+      "publication_date": "2026-11-30",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-02T18:17:57+00:00",
       "sensor_id": "ofr_fsi_credit",
       "source": "U.S. Office of Financial Research",
       "source_identifier": "ofr_fsi:credit",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
       "status": "ok",
       "unit": "standard_deviation_contribution",
-      "value": -0.759
+      "value": -0.782
     },
     "ofr_fsi_us": {
       "access": "public",
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-30",
       "data_kind": "derived",
       "frequency": "daily",
       "instrument": "OFR Financial Stress Index United States contribution",
@@ -268,41 +268,41 @@
         "publication_date_method": "dataset date"
       },
       "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
-      "publication_date": "2026-11-26",
+      "publication_date": "2026-11-30",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-02T18:17:57+00:00",
       "sensor_id": "ofr_fsi_us",
       "source": "U.S. Office of Financial Research",
       "source_identifier": "ofr_fsi:united_states",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
       "status": "ok",
       "unit": "standard_deviation_contribution",
-      "value": -0.508
+      "value": -0.81
     },
     "on_rrp_usage": {
       "access": "public",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "data_kind": "observed",
       "frequency": "daily",
       "instrument": "NY Fed ON RRP accepted amount",
       "latency": "publication",
       "metadata": {
-        "last_updated": "2026-11-30 13:15:30",
-        "operation_id": "RP 113026 27",
+        "last_updated": "2026-12-02 13:15:40",
+        "operation_id": "RP 120226 27",
         "publication_date_method": "operation_date",
         "unit_conversion": "USD / 1,000,000,000"
       },
       "methodology": "Accepted amount for official fixed-rate overnight reverse repo operation; USD converted to billions.",
-      "publication_date": "2026-11-30",
+      "publication_date": "2026-12-02",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-02T18:17:57+00:00",
       "sensor_id": "on_rrp_usage",
       "source": "Federal Reserve Bank of New York",
-      "source_identifier": "nyfed_on_rrp:RP 113026 27",
-      "source_url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2025-01-01&endDate=2026-12-01&operationTypes=Reverse+Repo&method=fixed&term=overnight",
+      "source_identifier": "nyfed_on_rrp:RP 120226 27",
+      "source_url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2025-01-01&endDate=2026-12-02&operationTypes=Reverse+Repo&method=fixed&term=overnight",
       "status": "ok",
       "unit": "billion_usd",
-      "value": 0.242
+      "value": 0.876
     },
     "tga_balance": {
       "access": "public",
