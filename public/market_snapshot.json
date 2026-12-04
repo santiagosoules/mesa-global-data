@@ -2,7 +2,7 @@
   "analyses": [
     {
       "as_of": "2026-11-17",
-      "created_at": "2026-12-03T22:09:56+00:00",
+      "created_at": "2026-12-04T11:34:30+00:00",
       "evidence_level": "derived_from_official_observations",
       "id": "cot_nq_mnq_reconciliation_2026-11-17",
       "mode": "weekly",
@@ -211,10 +211,10 @@
       "id": "on_rrp_usage",
       "instrument": "NY Fed ON RRP accepted amount",
       "latest_as_of": "2026-12-03",
-      "latest_retrieved_at": "2026-12-03T22:09:55+00:00",
+      "latest_retrieved_at": "2026-12-04T11:34:28+00:00",
       "max_age_days": 5,
       "name": "Overnight reverse repo usage",
-      "observation_count": 960,
+      "observation_count": 961,
       "primary_source": "Federal Reserve Bank of New York",
       "unit": "billion_usd"
     },
@@ -238,11 +238,11 @@
       "group_name": "rates",
       "id": "us10y_real_yield",
       "instrument": "U.S. Treasury 10-Year TIPS Constant Maturity",
-      "latest_as_of": "2026-11-30",
-      "latest_retrieved_at": "2026-12-01T11:55:28+00:00",
+      "latest_as_of": "2026-12-03",
+      "latest_retrieved_at": "2026-12-04T11:34:28+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 10Y real yield",
-      "observation_count": 228,
+      "observation_count": 231,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     },
@@ -252,11 +252,11 @@
       "group_name": "rates",
       "id": "us10y_yield",
       "instrument": "U.S. Treasury 10-Year Constant Maturity",
-      "latest_as_of": "2026-11-30",
-      "latest_retrieved_at": "2026-12-01T11:55:28+00:00",
+      "latest_as_of": "2026-12-03",
+      "latest_retrieved_at": "2026-12-04T11:34:28+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 10Y yield",
-      "observation_count": 228,
+      "observation_count": 231,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     },
@@ -266,16 +266,16 @@
       "group_name": "rates",
       "id": "us2y_yield",
       "instrument": "U.S. Treasury 2-Year Constant Maturity",
-      "latest_as_of": "2026-11-30",
-      "latest_retrieved_at": "2026-12-01T11:55:28+00:00",
+      "latest_as_of": "2026-12-03",
+      "latest_retrieved_at": "2026-12-04T11:34:28+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 2Y yield",
-      "observation_count": 228,
+      "observation_count": 231,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     }
   ],
-  "generated_at": "2026-12-03T22:09:56+00:00",
+  "generated_at": "2026-12-04T11:34:30+00:00",
   "observations": {
     "bank_reserves": {
       "access": "public",
@@ -606,7 +606,7 @@
     },
     "us10y_real_yield": {
       "access": "public",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-03",
       "data_kind": "observed",
       "frequency": "daily",
       "instrument": "U.S. Treasury 10-Year TIPS Constant Maturity",
@@ -616,20 +616,20 @@
         "treasury_field": "TC_10YEAR"
       },
       "methodology": "Official Treasury daily par yield curve field TC_10YEAR.",
-      "publication_date": "2026-11-30",
+      "publication_date": "2026-12-03",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-04T11:34:28+00:00",
       "sensor_id": "us10y_real_yield",
       "source": "U.S. Department of the Treasury",
       "source_identifier": "treasury:TC_10YEAR",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
       "status": "ok",
       "unit": "percent",
-      "value": 2.78
+      "value": 2.95
     },
     "us10y_yield": {
       "access": "public",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-03",
       "data_kind": "observed",
       "frequency": "daily",
       "instrument": "U.S. Treasury 10-Year Constant Maturity",
@@ -639,20 +639,20 @@
         "treasury_field": "BC_10YEAR"
       },
       "methodology": "Official Treasury daily par yield curve field BC_10YEAR.",
-      "publication_date": "2026-11-30",
+      "publication_date": "2026-12-03",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-04T11:34:28+00:00",
       "sensor_id": "us10y_yield",
       "source": "U.S. Department of the Treasury",
       "source_identifier": "treasury:BC_10YEAR",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "status": "ok",
       "unit": "percent",
-      "value": 4.93
+      "value": 5.08
     },
     "us2y_yield": {
       "access": "public",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-03",
       "data_kind": "observed",
       "frequency": "daily",
       "instrument": "U.S. Treasury 2-Year Constant Maturity",
@@ -662,16 +662,16 @@
         "treasury_field": "BC_2YEAR"
       },
       "methodology": "Official Treasury daily par yield curve field BC_2YEAR.",
-      "publication_date": "2026-11-30",
+      "publication_date": "2026-12-03",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-01T11:55:28+00:00",
+      "retrieved_at": "2026-12-04T11:34:28+00:00",
       "sensor_id": "us2y_yield",
       "source": "U.S. Department of the Treasury",
       "source_identifier": "treasury:BC_2YEAR",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
       "status": "ok",
       "unit": "percent",
-      "value": 4.74
+      "value": 4.86
     }
   },
   "publication_status": "public_static_data",
@@ -684,32 +684,32 @@
     "issue_count": 6,
     "issues": [
       {
-        "detail": "16 days",
+        "detail": "17 days",
         "sensor_id": "nq_cot_asset_manager_net",
         "type": "stale"
       },
       {
-        "detail": "16 days",
+        "detail": "17 days",
         "sensor_id": "nq_cot_leveraged_funds_net",
         "type": "stale"
       },
       {
-        "detail": "16 days",
+        "detail": "17 days",
         "sensor_id": "nq_cot_open_interest",
         "type": "stale"
       },
       {
-        "detail": "29 days",
+        "detail": "30 days",
         "sensor_id": "fed_balance_assets",
         "type": "stale"
       },
       {
-        "detail": "29 days",
+        "detail": "30 days",
         "sensor_id": "bank_reserves",
         "type": "stale"
       },
       {
-        "detail": "29 days",
+        "detail": "30 days",
         "sensor_id": "tga_balance",
         "type": "stale"
       }
