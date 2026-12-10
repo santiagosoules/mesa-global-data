@@ -2,7 +2,7 @@
   "analyses": [
     {
       "as_of": "2026-12-01",
-      "created_at": "2026-12-09T07:44:20+00:00",
+      "created_at": "2026-12-10T11:20:50+00:00",
       "evidence_level": "derived_from_official_observations",
       "id": "cot_nq_mnq_reconciliation_2026-12-01",
       "mode": "weekly",
@@ -131,6 +131,6 @@
       "title": "CFTC NQ/MNQ leveraged funds reconciliation"
     }
   ],
-  "generated_at": "2026-12-09T07:44:21+00:00",
+  "generated_at": "2026-12-10T11:20:51+00:00",
   "schema_version": "1.1.0"
 }
