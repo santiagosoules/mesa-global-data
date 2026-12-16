@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:52:28+00:00",
+  "generated_at": "2026-12-16T10:13:35+00:00",
   "schema_version": "1.1.0",
   "sensors": [
     {
@@ -106,11 +106,11 @@
       "group_name": "liquidity",
       "id": "on_rrp_usage",
       "instrument": "NY Fed ON RRP accepted amount",
-      "latest_as_of": "2026-12-14",
-      "latest_retrieved_at": "2026-12-15T16:52:26+00:00",
+      "latest_as_of": "2026-12-15",
+      "latest_retrieved_at": "2026-12-16T10:13:34+00:00",
       "max_age_days": 5,
       "name": "Overnight reverse repo usage",
-      "observation_count": 974,
+      "observation_count": 976,
       "primary_source": "Federal Reserve Bank of New York",
       "unit": "billion_usd"
     },
@@ -134,11 +134,11 @@
       "group_name": "rates",
       "id": "us10y_real_yield",
       "instrument": "U.S. Treasury 10-Year TIPS Constant Maturity",
-      "latest_as_of": "2026-12-14",
-      "latest_retrieved_at": "2026-12-15T16:52:26+00:00",
+      "latest_as_of": "2026-12-15",
+      "latest_retrieved_at": "2026-12-16T10:13:34+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 10Y real yield",
-      "observation_count": 238,
+      "observation_count": 239,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     },
@@ -148,11 +148,11 @@
       "group_name": "rates",
       "id": "us10y_yield",
       "instrument": "U.S. Treasury 10-Year Constant Maturity",
-      "latest_as_of": "2026-12-14",
-      "latest_retrieved_at": "2026-12-15T16:52:26+00:00",
+      "latest_as_of": "2026-12-15",
+      "latest_retrieved_at": "2026-12-16T10:13:34+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 10Y yield",
-      "observation_count": 238,
+      "observation_count": 239,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     },
@@ -162,11 +162,11 @@
       "group_name": "rates",
       "id": "us2y_yield",
       "instrument": "U.S. Treasury 2-Year Constant Maturity",
-      "latest_as_of": "2026-12-14",
-      "latest_retrieved_at": "2026-12-15T16:52:26+00:00",
+      "latest_as_of": "2026-12-15",
+      "latest_retrieved_at": "2026-12-16T10:13:34+00:00",
       "max_age_days": 5,
       "name": "U.S. Treasury 2Y yield",
-      "observation_count": 238,
+      "observation_count": 239,
       "primary_source": "U.S. Treasury",
       "unit": "percent"
     }
@@ -185,19 +185,19 @@
       "status": "error"
     },
     {
-      "checked_at": "2026-12-15T16:52:27+00:00",
+      "checked_at": "2026-12-16T10:13:34+00:00",
       "source": "Federal Reserve Bank of New York",
       "source_identifier": "nyfed",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-15T16:52:27+00:00",
+      "checked_at": "2026-12-16T10:13:35+00:00",
       "source": "U.S. Office of Financial Research",
       "source_identifier": "ofr",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-15T16:52:26+00:00",
+      "checked_at": "2026-12-16T10:13:34+00:00",
       "source": "U.S. Department of the Treasury",
       "source_identifier": "treasury",
       "status": "ok"
