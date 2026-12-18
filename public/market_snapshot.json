@@ -2,7 +2,7 @@
   "analyses": [
     {
       "as_of": "2026-12-08",
-      "created_at": "2026-12-18T02:29:37+00:00",
+      "created_at": "2026-12-18T02:40:58+00:00",
       "evidence_level": "derived_from_official_observations",
       "id": "cot_nq_mnq_reconciliation_2026-12-08",
       "mode": "weekly",
@@ -266,7 +266,7 @@
       "latest_retrieved_at": "2026-12-18T02:29:35+00:00",
       "max_age_days": 5,
       "name": "Overnight reverse repo usage",
-      "observation_count": 980,
+      "observation_count": 489,
       "primary_source": "Federal Reserve Bank of New York",
       "unit": "billion_usd"
     },
@@ -327,7 +327,7 @@
       "unit": "percent"
     }
   ],
-  "generated_at": "2026-12-18T02:29:38+00:00",
+  "generated_at": "2026-12-18T02:40:59+00:00",
   "observations": {
     "bank_reserves": {
       "access": "public",
