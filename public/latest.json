@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:20:43+00:00",
+  "generated_at": "2026-12-26T03:08:08+00:00",
   "observations": {
     "bank_reserves": {
       "access": "public",
@@ -233,7 +233,7 @@
     },
     "ofr_fsi_credit": {
       "access": "public",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "data_kind": "derived",
       "frequency": "daily",
       "instrument": "OFR Financial Stress Index credit-market contribution",
@@ -244,20 +244,20 @@
         "publication_date_method": "dataset date"
       },
       "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
-      "publication_date": "2026-12-22",
+      "publication_date": "2026-12-23",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-25T03:13:29+00:00",
+      "retrieved_at": "2026-12-26T03:08:06+00:00",
       "sensor_id": "ofr_fsi_credit",
       "source": "U.S. Office of Financial Research",
       "source_identifier": "ofr_fsi:credit",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
       "status": "ok",
       "unit": "standard_deviation_contribution",
-      "value": -0.778
+      "value": -0.781
     },
     "ofr_fsi_us": {
       "access": "public",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "data_kind": "derived",
       "frequency": "daily",
       "instrument": "OFR Financial Stress Index United States contribution",
@@ -268,16 +268,16 @@
         "publication_date_method": "dataset date"
       },
       "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
-      "publication_date": "2026-12-22",
+      "publication_date": "2026-12-23",
       "quality": "official_primary",
-      "retrieved_at": "2026-12-25T03:13:29+00:00",
+      "retrieved_at": "2026-12-26T03:08:06+00:00",
       "sensor_id": "ofr_fsi_us",
       "source": "U.S. Office of Financial Research",
       "source_identifier": "ofr_fsi:united_states",
       "source_url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
       "status": "ok",
       "unit": "standard_deviation_contribution",
-      "value": -1.009
+      "value": -1.087
     },
     "on_rrp_usage": {
       "access": "public",
