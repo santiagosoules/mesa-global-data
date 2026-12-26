@@ -1,6 +1,32 @@
 {
   "analyses": [
     {
+      "as_of": "2026-12-21",
+      "created_at": "2026-12-26T03:25:14+00:00",
+      "evidence_level": "derived_from_official_observations",
+      "id": "cot_nq_mnq_reconciliation_2026-12-21",
+      "mode": "weekly",
+      "payload": {
+        "corrected_conclusion": "Leveraged Funds were net short on a consolidated, NQ-equivalent basis; the NQ-only +950 net omitted the MNQ -86,381 net.",
+        "derived_consolidated_net_nq_equivalent": -13776.5,
+        "derived_weekly_change_nq_equivalent": -21778.5,
+        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+        "mnq_net_contracts": -38195,
+        "mnq_net_nq_equivalent": -3819.5,
+        "nq_net_contracts": -9957,
+        "official_consolidated_net_nq_equivalent": -13777,
+        "official_weekly_change_nq_equivalent": -21779,
+        "rounding_note": "CFTC 20974+ is reported in whole NQ-equivalent contracts.",
+        "source_codes": {
+          "consolidated": "20974+",
+          "mnq": "209747",
+          "nq": "209742"
+        },
+        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip"
+      },
+      "title": "CFTC NQ/MNQ leveraged funds reconciliation"
+    },
+    {
       "as_of": "2026-12-16",
       "created_at": "2026-12-26T03:08:08+00:00",
       "evidence_level": "derived_from_official_observations",
@@ -190,11 +216,11 @@
       "group_name": "cot",
       "id": "nq_cot_asset_manager_net",
       "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-      "latest_as_of": "2026-12-16",
-      "latest_retrieved_at": "2026-12-19T02:43:04+00:00",
+      "latest_as_of": "2026-12-21",
+      "latest_retrieved_at": "2026-12-26T03:25:14+00:00",
       "max_age_days": 10,
       "name": "NQ/MNQ consolidated asset manager net",
-      "observation_count": 51,
+      "observation_count": 52,
       "primary_source": "CFTC TFF Futures Only",
       "unit": "nq_equivalent_contracts"
     },
@@ -204,11 +230,11 @@
       "group_name": "cot",
       "id": "nq_cot_leveraged_funds_net",
       "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-      "latest_as_of": "2026-12-16",
-      "latest_retrieved_at": "2026-12-19T02:43:04+00:00",
+      "latest_as_of": "2026-12-21",
+      "latest_retrieved_at": "2026-12-26T03:25:14+00:00",
       "max_age_days": 10,
       "name": "NQ/MNQ consolidated leveraged funds net",
-      "observation_count": 51,
+      "observation_count": 52,
       "primary_source": "CFTC TFF Futures Only",
       "unit": "nq_equivalent_contracts"
     },
@@ -218,11 +244,11 @@
       "group_name": "cot",
       "id": "nq_cot_open_interest",
       "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-      "latest_as_of": "2026-12-16",
-      "latest_retrieved_at": "2026-12-19T02:43:04+00:00",
+      "latest_as_of": "2026-12-21",
+      "latest_retrieved_at": "2026-12-26T03:25:14+00:00",
       "max_age_days": 10,
       "name": "NQ/MNQ consolidated open interest",
-      "observation_count": 51,
+      "observation_count": 52,
       "primary_source": "CFTC TFF Futures Only",
       "unit": "nq_equivalent_contracts"
     },
@@ -292,7 +318,7 @@
       "latest_retrieved_at": "2026-12-26T03:08:06+00:00",
       "max_age_days": 5,
       "name": "Overnight reverse repo usage",
-      "observation_count": 991,
+      "observation_count": 494,
       "primary_source": "Federal Reserve Bank of New York",
       "unit": "billion_usd"
     },
@@ -372,7 +398,7 @@
     "refresh_model": "scheduled_static_bundle",
     "update_contract": "MESA_INTEL_DATA_URL"
   },
-  "generated_at": "2026-12-26T03:08:08+00:00",
+  "generated_at": "2026-12-26T03:25:14+00:00",
   "schema_version": "1.1.0",
   "sensors": {
     "bank_reserves": {
@@ -740,11 +766,74 @@
         "primary_source": "CFTC TFF Futures Only",
         "unit": "nq_equivalent_contracts"
       },
-      "delta": -7042.0,
+      "delta": 1034.0,
       "delta_period": "weekly",
-      "history_end": "2026-12-16",
+      "history_end": "2026-12-21",
       "history_start": "2026-01-06",
       "latest": {
+        "access": "public",
+        "as_of": "2026-12-21",
+        "data_kind": "derived",
+        "frequency": "weekly",
+        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
+        "latency": "publication",
+        "metadata": {
+          "cftc_report": "Traders in Financial Futures, Futures Only",
+          "contract_codes": {
+            "consolidated": "20974+",
+            "mnq": "209747",
+            "nq": "209742"
+          },
+          "contract_multipliers_usd_per_point": {
+            "mnq": 2,
+            "nq": 20
+          },
+          "publication_date_method": "HTTP Last-Modified",
+          "reconciliation": {
+            "category": "asset_manager",
+            "derived_consolidated": {
+              "net_nq_equivalent": 74412.7,
+              "weekly_change_nq_equivalent": 1034.5
+            },
+            "mnq": {
+              "change_net": 315,
+              "change_nq_equivalent": 31.5,
+              "long": 16290,
+              "net": 16117,
+              "net_nq_equivalent": 1611.7,
+              "short": 173
+            },
+            "mnq_to_nq_factor": 0.1,
+            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+            "nq": {
+              "change_net": 1003,
+              "long": 108689,
+              "net": 72801,
+              "short": 35888
+            },
+            "official_consolidated": {
+              "long": 110289,
+              "net_nq_equivalent": 74413,
+              "short": 35876,
+              "weekly_change_nq_equivalent": 1034
+            },
+            "rounding_discrepancy": 0.3000000000029104,
+            "weekly_change_rounding_discrepancy": -0.5
+          }
+        },
+        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+        "publication_date": "2026-12-23",
+        "quality": "official_primary_reconciled",
+        "retrieved_at": "2026-12-26T03:25:14+00:00",
+        "sensor_id": "nq_cot_asset_manager_net",
+        "source": "U.S. Commodity Futures Trading Commission",
+        "source_identifier": "cftc:20974+:asset_manager",
+        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+        "status": "ok",
+        "unit": "nq_equivalent_contracts",
+        "value": 74413.0
+      },
+      "previous": {
         "access": "public",
         "as_of": "2026-12-16",
         "data_kind": "derived",
@@ -806,69 +895,6 @@
         "status": "ok",
         "unit": "nq_equivalent_contracts",
         "value": 73379.0
-      },
-      "previous": {
-        "access": "public",
-        "as_of": "2026-12-14",
-        "data_kind": "derived",
-        "frequency": "weekly",
-        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-        "latency": "publication",
-        "metadata": {
-          "cftc_report": "Traders in Financial Futures, Futures Only",
-          "contract_codes": {
-            "consolidated": "20974+",
-            "mnq": "209747",
-            "nq": "209742"
-          },
-          "contract_multipliers_usd_per_point": {
-            "mnq": 2,
-            "nq": 20
-          },
-          "publication_date_method": "scheduled Friday after Tuesday",
-          "reconciliation": {
-            "category": "asset_manager",
-            "derived_consolidated": {
-              "net_nq_equivalent": 80421.4,
-              "weekly_change_nq_equivalent": -3032.5
-            },
-            "mnq": {
-              "change_net": -2485,
-              "change_nq_equivalent": -248.5,
-              "long": 15614,
-              "net": 15614,
-              "net_nq_equivalent": 1561.4,
-              "short": 0
-            },
-            "mnq_to_nq_factor": 0.1,
-            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
-            "nq": {
-              "change_net": -2784,
-              "long": 112414,
-              "net": 78860,
-              "short": 33554
-            },
-            "official_consolidated": {
-              "long": 113975,
-              "net_nq_equivalent": 80421,
-              "short": 33554,
-              "weekly_change_nq_equivalent": -3033
-            },
-            "rounding_discrepancy": -0.39999999999417923,
-            "weekly_change_rounding_discrepancy": -0.5
-          }
-        },
-        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
-        "publication_date": "2026-12-18",
-        "quality": "official_primary_reconciled",
-        "retrieved_at": "2026-12-19T02:43:04+00:00",
-        "sensor_id": "nq_cot_asset_manager_net",
-        "source": "U.S. Commodity Futures Trading Commission",
-        "source_identifier": "cftc:20974+:asset_manager",
-        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
-        "status": "ok",
-        "unit": "nq_equivalent_contracts",
-        "value": 80421.0
       },
       "provenance": {
         "access": "public",
@@ -3434,15 +3460,65 @@
           "publication_date": "2026-12-18",
           "retrieved_at": "2026-12-19T02:43:04+00:00",
           "value": 73379.0
+        },
+        {
+          "as_of": "2026-12-21",
+          "metadata": {
+            "cftc_report": "Traders in Financial Futures, Futures Only",
+            "contract_codes": {
+              "consolidated": "20974+",
+              "mnq": "209747",
+              "nq": "209742"
+            },
+            "contract_multipliers_usd_per_point": {
+              "mnq": 2,
+              "nq": 20
+            },
+            "publication_date_method": "HTTP Last-Modified",
+            "reconciliation": {
+              "category": "asset_manager",
+              "derived_consolidated": {
+                "net_nq_equivalent": 74412.7,
+                "weekly_change_nq_equivalent": 1034.5
+              },
+              "mnq": {
+                "change_net": 315,
+                "change_nq_equivalent": 31.5,
+                "long": 16290,
+                "net": 16117,
+                "net_nq_equivalent": 1611.7,
+                "short": 173
+              },
+              "mnq_to_nq_factor": 0.1,
+              "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+              "nq": {
+                "change_net": 1003,
+                "long": 108689,
+                "net": 72801,
+                "short": 35888
+              },
+              "official_consolidated": {
+                "long": 110289,
+                "net_nq_equivalent": 74413,
+                "short": 35876,
+                "weekly_change_nq_equivalent": 1034
+              },
+              "rounding_discrepancy": 0.3000000000029104,
+              "weekly_change_rounding_discrepancy": -0.5
+            }
+          },
+          "publication_date": "2026-12-23",
+          "retrieved_at": "2026-12-26T03:25:14+00:00",
+          "value": 74413.0
         }
       ],
       "update_status": {
-        "age_days": 10,
-        "checked_at": "2026-12-19T02:43:04+00:00",
+        "age_days": 5,
+        "checked_at": "2026-12-26T03:25:14+00:00",
         "detail": "source check passed",
         "label": "actualizado",
-        "last_valid_as_of": "2026-12-16",
-        "last_valid_retrieved_at": "2026-12-19T02:43:04+00:00",
+        "last_valid_as_of": "2026-12-21",
+        "last_valid_retrieved_at": "2026-12-26T03:25:14+00:00",
         "max_age_days": 10,
         "source_identifier": "cftc",
         "status": "updated"
@@ -3459,11 +3535,74 @@
         "primary_source": "CFTC TFF Futures Only",
         "unit": "nq_equivalent_contracts"
       },
-      "delta": 10970.0,
+      "delta": -21779.0,
       "delta_period": "weekly",
-      "history_end": "2026-12-16",
+      "history_end": "2026-12-21",
       "history_start": "2026-01-06",
       "latest": {
+        "access": "public",
+        "as_of": "2026-12-21",
+        "data_kind": "derived",
+        "frequency": "weekly",
+        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
+        "latency": "publication",
+        "metadata": {
+          "cftc_report": "Traders in Financial Futures, Futures Only",
+          "contract_codes": {
+            "consolidated": "20974+",
+            "mnq": "209747",
+            "nq": "209742"
+          },
+          "contract_multipliers_usd_per_point": {
+            "mnq": 2,
+            "nq": 20
+          },
+          "publication_date_method": "HTTP Last-Modified",
+          "reconciliation": {
+            "category": "leveraged_funds",
+            "derived_consolidated": {
+              "net_nq_equivalent": -13776.5,
+              "weekly_change_nq_equivalent": -21778.5
+            },
+            "mnq": {
+              "change_net": -52555,
+              "change_nq_equivalent": -5255.5,
+              "long": 26452,
+              "net": -38195,
+              "net_nq_equivalent": -3819.5,
+              "short": 64647
+            },
+            "mnq_to_nq_factor": 0.1,
+            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+            "nq": {
+              "change_net": -16523,
+              "long": 48354,
+              "net": -9957,
+              "short": 58311
+            },
+            "official_consolidated": {
+              "long": 48238,
+              "net_nq_equivalent": -13777,
+              "short": 62015,
+              "weekly_change_nq_equivalent": -21779
+            },
+            "rounding_discrepancy": -0.5,
+            "weekly_change_rounding_discrepancy": -0.5
+          }
+        },
+        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+        "publication_date": "2026-12-23",
+        "quality": "official_primary_reconciled",
+        "retrieved_at": "2026-12-26T03:25:14+00:00",
+        "sensor_id": "nq_cot_leveraged_funds_net",
+        "source": "U.S. Commodity Futures Trading Commission",
+        "source_identifier": "cftc:20974+:leveraged_funds",
+        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+        "status": "ok",
+        "unit": "nq_equivalent_contracts",
+        "value": -13777.0
+      },
+      "previous": {
         "access": "public",
         "as_of": "2026-12-16",
         "data_kind": "derived",
@@ -3525,69 +3664,6 @@
         "status": "ok",
         "unit": "nq_equivalent_contracts",
         "value": 8002.0
-      },
-      "previous": {
-        "access": "public",
-        "as_of": "2026-12-14",
-        "data_kind": "derived",
-        "frequency": "weekly",
-        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-        "latency": "publication",
-        "metadata": {
-          "cftc_report": "Traders in Financial Futures, Futures Only",
-          "contract_codes": {
-            "consolidated": "20974+",
-            "mnq": "209747",
-            "nq": "209742"
-          },
-          "contract_multipliers_usd_per_point": {
-            "mnq": 2,
-            "nq": 20
-          },
-          "publication_date_method": "scheduled Friday after Tuesday",
-          "reconciliation": {
-            "category": "leveraged_funds",
-            "derived_consolidated": {
-              "net_nq_equivalent": -2968.0,
-              "weekly_change_nq_equivalent": -821.8
-            },
-            "mnq": {
-              "change_net": 15212,
-              "change_nq_equivalent": 1521.2,
-              "long": 62939,
-              "net": 2050,
-              "net_nq_equivalent": 205.0,
-              "short": 60889
-            },
-            "mnq_to_nq_factor": 0.1,
-            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
-            "nq": {
-              "change_net": -2343,
-              "long": 51381,
-              "net": -3173,
-              "short": 54554
-            },
-            "official_consolidated": {
-              "long": 48341,
-              "net_nq_equivalent": -2968,
-              "short": 51309,
-              "weekly_change_nq_equivalent": -822
-            },
-            "rounding_discrepancy": 0.0,
-            "weekly_change_rounding_discrepancy": -0.20000000000004547
-          }
-        },
-        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
-        "publication_date": "2026-12-18",
-        "quality": "official_primary_reconciled",
-        "retrieved_at": "2026-12-19T02:43:04+00:00",
-        "sensor_id": "nq_cot_leveraged_funds_net",
-        "source": "U.S. Commodity Futures Trading Commission",
-        "source_identifier": "cftc:20974+:leveraged_funds",
-        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
-        "status": "ok",
-        "unit": "nq_equivalent_contracts",
-        "value": -2968.0
       },
       "provenance": {
         "access": "public",
@@ -6153,15 +6229,65 @@
           "publication_date": "2026-12-18",
           "retrieved_at": "2026-12-19T02:43:04+00:00",
           "value": 8002.0
+        },
+        {
+          "as_of": "2026-12-21",
+          "metadata": {
+            "cftc_report": "Traders in Financial Futures, Futures Only",
+            "contract_codes": {
+              "consolidated": "20974+",
+              "mnq": "209747",
+              "nq": "209742"
+            },
+            "contract_multipliers_usd_per_point": {
+              "mnq": 2,
+              "nq": 20
+            },
+            "publication_date_method": "HTTP Last-Modified",
+            "reconciliation": {
+              "category": "leveraged_funds",
+              "derived_consolidated": {
+                "net_nq_equivalent": -13776.5,
+                "weekly_change_nq_equivalent": -21778.5
+              },
+              "mnq": {
+                "change_net": -52555,
+                "change_nq_equivalent": -5255.5,
+                "long": 26452,
+                "net": -38195,
+                "net_nq_equivalent": -3819.5,
+                "short": 64647
+              },
+              "mnq_to_nq_factor": 0.1,
+              "normalization": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+              "nq": {
+                "change_net": -16523,
+                "long": 48354,
+                "net": -9957,
+                "short": 58311
+              },
+              "official_consolidated": {
+                "long": 48238,
+                "net_nq_equivalent": -13777,
+                "short": 62015,
+                "weekly_change_nq_equivalent": -21779
+              },
+              "rounding_discrepancy": -0.5,
+              "weekly_change_rounding_discrepancy": -0.5
+            }
+          },
+          "publication_date": "2026-12-23",
+          "retrieved_at": "2026-12-26T03:25:14+00:00",
+          "value": -13777.0
         }
       ],
       "update_status": {
-        "age_days": 10,
-        "checked_at": "2026-12-19T02:43:04+00:00",
+        "age_days": 5,
+        "checked_at": "2026-12-26T03:25:14+00:00",
         "detail": "source check passed",
         "label": "actualizado",
-        "last_valid_as_of": "2026-12-16",
-        "last_valid_retrieved_at": "2026-12-19T02:43:04+00:00",
+        "last_valid_as_of": "2026-12-21",
+        "last_valid_retrieved_at": "2026-12-26T03:25:14+00:00",
         "max_age_days": 10,
         "source_identifier": "cftc",
         "status": "updated"
@@ -6178,11 +6304,67 @@
         "primary_source": "CFTC TFF Futures Only",
         "unit": "nq_equivalent_contracts"
       },
-      "delta": 23575.0,
+      "delta": -78418.0,
       "delta_period": "weekly",
-      "history_end": "2026-12-16",
+      "history_end": "2026-12-21",
       "history_start": "2026-01-06",
       "latest": {
+        "access": "public",
+        "as_of": "2026-12-21",
+        "data_kind": "observed",
+        "frequency": "weekly",
+        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
+        "latency": "publication",
+        "metadata": {
+          "cftc_report": "Traders in Financial Futures, Futures Only",
+          "contract_codes": {
+            "consolidated": "20974+",
+            "mnq": "209747",
+            "nq": "209742"
+          },
+          "contract_multipliers_usd_per_point": {
+            "mnq": 2,
+            "nq": 20
+          },
+          "publication_date_method": "HTTP Last-Modified",
+          "reconciliation": {
+            "derived_consolidated": {
+              "open_interest": 269390.0,
+              "weekly_change": -78418.4
+            },
+            "mnq": {
+              "open_interest": 100600,
+              "open_interest_nq_equivalent": 10060.0,
+              "weekly_change": -101884,
+              "weekly_change_nq_equivalent": -10188.400000000001
+            },
+            "mnq_to_nq_factor": 0.1,
+            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * 0.1",
+            "nq": {
+              "open_interest": 259330,
+              "weekly_change": -68230
+            },
+            "official_consolidated": {
+              "open_interest": 269390,
+              "weekly_change": -78418
+            },
+            "rounding_discrepancy": 0.0,
+            "weekly_change_rounding_discrepancy": 0.39999999999417923
+          }
+        },
+        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * 0.1",
+        "publication_date": "2026-12-23",
+        "quality": "official_primary_reconciled",
+        "retrieved_at": "2026-12-26T03:25:14+00:00",
+        "sensor_id": "nq_cot_open_interest",
+        "source": "U.S. Commodity Futures Trading Commission",
+        "source_identifier": "cftc:20974+:open_interest",
+        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
+        "status": "ok",
+        "unit": "nq_equivalent_contracts",
+        "value": 269390.0
+      },
+      "previous": {
         "access": "public",
         "as_of": "2026-12-16",
         "data_kind": "observed",
@@ -6237,62 +6419,6 @@
         "status": "ok",
         "unit": "nq_equivalent_contracts",
         "value": 347808.0
-      },
-      "previous": {
-        "access": "public",
-        "as_of": "2026-12-14",
-        "data_kind": "observed",
-        "frequency": "weekly",
-        "instrument": "CFTC NASDAQ-100 Consolidated Futures Only",
-        "latency": "publication",
-        "metadata": {
-          "cftc_report": "Traders in Financial Futures, Futures Only",
-          "contract_codes": {
-            "consolidated": "20974+",
-            "mnq": "209747",
-            "nq": "209742"
-          },
-          "contract_multipliers_usd_per_point": {
-            "mnq": 2,
-            "nq": 20
-          },
-          "publication_date_method": "scheduled Friday after Tuesday",
-          "reconciliation": {
-            "derived_consolidated": {
-              "open_interest": 324232.8,
-              "weekly_change": 13970.2
-            },
-            "mnq": {
-              "open_interest": 184168,
-              "open_interest_nq_equivalent": 18416.8,
-              "weekly_change": 14502,
-              "weekly_change_nq_equivalent": 1450.2
-            },
-            "mnq_to_nq_factor": 0.1,
-            "normalization": "NQ equivalent = NQ contracts + MNQ contracts * 0.1",
-            "nq": {
-              "open_interest": 305816,
-              "weekly_change": 12520
-            },
-            "official_consolidated": {
-              "open_interest": 324233,
-              "weekly_change": 13970
-            },
-            "rounding_discrepancy": 0.20000000001164153,
-            "weekly_change_rounding_discrepancy": -0.2000000000007276
-          }
-        },
-        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * 0.1",
-        "publication_date": "2026-12-18",
-        "quality": "official_primary_reconciled",
-        "retrieved_at": "2026-12-19T02:43:04+00:00",
-        "sensor_id": "nq_cot_open_interest",
-        "source": "U.S. Commodity Futures Trading Commission",
-        "source_identifier": "cftc:20974+:open_interest",
-        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
-        "status": "ok",
-        "unit": "nq_equivalent_contracts",
-        "value": 324233.0
       },
       "provenance": {
         "access": "public",
@@ -8501,15 +8627,58 @@
           "publication_date": "2026-12-18",
           "retrieved_at": "2026-12-19T02:43:04+00:00",
           "value": 347808.0
+        },
+        {
+          "as_of": "2026-12-21",
+          "metadata": {
+            "cftc_report": "Traders in Financial Futures, Futures Only",
+            "contract_codes": {
+              "consolidated": "20974+",
+              "mnq": "209747",
+              "nq": "209742"
+            },
+            "contract_multipliers_usd_per_point": {
+              "mnq": 2,
+              "nq": 20
+            },
+            "publication_date_method": "HTTP Last-Modified",
+            "reconciliation": {
+              "derived_consolidated": {
+                "open_interest": 269390.0,
+                "weekly_change": -78418.4
+              },
+              "mnq": {
+                "open_interest": 100600,
+                "open_interest_nq_equivalent": 10060.0,
+                "weekly_change": -101884,
+                "weekly_change_nq_equivalent": -10188.400000000001
+              },
+              "mnq_to_nq_factor": 0.1,
+              "normalization": "NQ equivalent = NQ contracts + MNQ contracts * 0.1",
+              "nq": {
+                "open_interest": 259330,
+                "weekly_change": -68230
+              },
+              "official_consolidated": {
+                "open_interest": 269390,
+                "weekly_change": -78418
+              },
+              "rounding_discrepancy": 0.0,
+              "weekly_change_rounding_discrepancy": 0.39999999999417923
+            }
+          },
+          "publication_date": "2026-12-23",
+          "retrieved_at": "2026-12-26T03:25:14+00:00",
+          "value": 269390.0
         }
       ],
       "update_status": {
-        "age_days": 10,
-        "checked_at": "2026-12-19T02:43:04+00:00",
+        "age_days": 5,
+        "checked_at": "2026-12-26T03:25:14+00:00",
         "detail": "source check passed",
         "label": "actualizado",
-        "last_valid_as_of": "2026-12-16",
-        "last_valid_retrieved_at": "2026-12-19T02:43:04+00:00",
+        "last_valid_as_of": "2026-12-21",
+        "last_valid_retrieved_at": "2026-12-26T03:25:14+00:00",
         "max_age_days": 10,
         "source_identifier": "cftc",
         "status": "updated"
@@ -8561,11 +8730,7 @@
         "frequency": "daily",
         "instrument": "OFR Financial Stress Index credit-market contribution",
         "latency": "publication",
-        "metadata": {
-          "citation": "Office of Financial Research Financial Stress Index",
-          "ofr_fsi_column": "Credit",
-          "publication_date_method": "dataset date"
-        },
+        "metadata": {},
         "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
         "publication_date": "2026-12-22",
         "quality": "official_primary",
@@ -49632,11 +49797,7 @@
         "frequency": "daily",
         "instrument": "OFR Financial Stress Index United States contribution",
         "latency": "publication",
-        "metadata": {
-          "citation": "Office of Financial Research Financial Stress Index",
-          "ofr_fsi_column": "United States",
-          "publication_date_method": "dataset date"
-        },
+        "metadata": {},
         "methodology": "Official OFR Financial Stress Index component contribution, measured in standard deviations.",
         "publication_date": "2026-12-22",
         "quality": "official_primary",
@@ -90704,20 +90865,15 @@
         "frequency": "daily",
         "instrument": "NY Fed ON RRP accepted amount",
         "latency": "publication",
-        "metadata": {
-          "last_updated": "2026-12-23 13:15:35",
-          "operation_id": "RP 122326 2",
-          "publication_date_method": "operation_date",
-          "unit_conversion": "USD / 1,000,000,000"
-        },
+        "metadata": {},
         "methodology": "Accepted amount for official fixed-rate overnight reverse repo operation; USD converted to billions.",
         "publication_date": "2026-12-23",
         "quality": "official_primary",
         "retrieved_at": "2026-12-26T03:08:06+00:00",
         "sensor_id": "on_rrp_usage",
         "source": "Federal Reserve Bank of New York",
-        "source_identifier": "nyfed_on_rrp:RP 122326 2",
-        "source_url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2025-01-01&endDate=2026-12-26&operationTypes=Reverse+Repo&method=fixed&term=overnight",
+        "source_identifier": "nyfed_on_rrp:RP 122426 2",
+        "source_url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2025-01-01&endDate=2026-12-25&operationTypes=Reverse+Repo&method=fixed&term=overnight",
         "status": "ok",
         "unit": "billion_usd",
         "value": 1.415
@@ -98580,7 +98736,7 @@
   },
   "sources": [
     {
-      "checked_at": "2026-12-19T02:43:04+00:00",
+      "checked_at": "2026-12-26T03:25:14+00:00",
       "source": "U.S. Commodity Futures Trading Commission",
       "source_identifier": "cftc",
       "status": "ok"

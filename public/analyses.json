@@ -1,6 +1,32 @@
 {
   "analyses": [
     {
+      "as_of": "2026-12-21",
+      "created_at": "2026-12-26T03:25:14+00:00",
+      "evidence_level": "derived_from_official_observations",
+      "id": "cot_nq_mnq_reconciliation_2026-12-21",
+      "mode": "weekly",
+      "payload": {
+        "corrected_conclusion": "Leveraged Funds were net short on a consolidated, NQ-equivalent basis; the NQ-only +950 net omitted the MNQ -86,381 net.",
+        "derived_consolidated_net_nq_equivalent": -13776.5,
+        "derived_weekly_change_nq_equivalent": -21778.5,
+        "methodology": "NQ equivalent = NQ contracts + MNQ contracts * (USD 2/point / USD 20/point)",
+        "mnq_net_contracts": -38195,
+        "mnq_net_nq_equivalent": -3819.5,
+        "nq_net_contracts": -9957,
+        "official_consolidated_net_nq_equivalent": -13777,
+        "official_weekly_change_nq_equivalent": -21779,
+        "rounding_note": "CFTC 20974+ is reported in whole NQ-equivalent contracts.",
+        "source_codes": {
+          "consolidated": "20974+",
+          "mnq": "209747",
+          "nq": "209742"
+        },
+        "source_url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip"
+      },
+      "title": "CFTC NQ/MNQ leveraged funds reconciliation"
+    },
+    {
       "as_of": "2026-12-16",
       "created_at": "2026-12-26T03:08:08+00:00",
       "evidence_level": "derived_from_official_observations",
@@ -183,6 +209,6 @@
       "title": "CFTC NQ/MNQ leveraged funds reconciliation"
     }
   ],
-  "generated_at": "2026-12-26T03:08:08+00:00",
+  "generated_at": "2026-12-26T03:25:14+00:00",
   "schema_version": "1.1.0"
 }
